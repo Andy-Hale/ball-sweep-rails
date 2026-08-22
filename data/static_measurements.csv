@@ -1,0 +1,27 @@
+measurement,rig,value,unit,notes
+rail_A_end_to_end,ProtoPasta,4960,ohm,2x4mm x 295mm rail
+rail_B_end_to_end,ProtoPasta,6610,ohm,
+rail_A_end_to_end,Amolen,26700,ohm,identical geometry (twin rig)
+rail_B_end_to_end,Amolen,17300,ohm,
+as_printed_resistivity_A,ProtoPasta,13.5,ohm_cm,spec 15 — matches
+as_printed_resistivity_B,ProtoPasta,17.9,ohm_cm,
+as_printed_resistivity_A,Amolen,72.4,ohm_cm,spec claim 1.42 — 33–51x worse as printed
+as_printed_resistivity_B,Amolen,46.9,ohm_cm,
+rail_isolation_no_ball,both,OL,,open on DMM; >20 Mohm
+ball_closure_25mm,ProtoPasta,9800,ohm,same-end wiring; position-dependent
+ball_closure_150mm,ProtoPasta,13370,ohm,
+ball_closure_270mm,ProtoPasta,17500,ohm,
+ball_closure_25mm,Amolen,27000,ohm,
+ball_closure_150mm,Amolen,34000,ohm,
+ball_closure_270mm,Amolen,43800,ohm,
+ball_contact_resistance,ProtoPasta,3000-4000,ohm_per_contact,static settled; printed-surface skin effect
+analog_position_slope,ProtoPasta,11.3,ADC_counts_per_mm,3-wire divider; 268mm window; 12-bit
+analog_noise_floor,ProtoPasta,±10,ADC_counts,≈ ±1mm; capless; alligator clips
+esp32_adc_usable_window,-,0.05-3.2,volt,11dB attenuation; measured via end dead zones (~4mm/~7mm)
+seated_ball_reading,ProtoPasta,60-75,ADC_counts,100k pull-up; settles from ~200 over seconds
+rolling_avgClosed,ProtoPasta,~300,ADC_counts,100k pull-up; "initial contact" regime
+run_in_contact_drift,Amolen,52000→31000,ohm,over first 20 passes (avgClosed 1398→960)
+ball,-,27,mm,1-1/16 inch chrome steel pinball; 80 g
+rail_cross_section,both,2x4,mm,sunk 1mm into body; 1mm proud
+rail_length,both,295,mm,pads 12x12x5mm at ends
+print,both,H2D dual-nozzle,,conductive ~220C; HTPLA 215-220C; slow for quality

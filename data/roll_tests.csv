@@ -1,0 +1,81 @@
+session,roll,filament,condition,transit_ms,closed_pct,dropouts,longest_ms,longestAt_ms,minADC,avgClosed
+1,1,ProtoPasta,untaped pads,2963,97.97,18,9.0,,0,346
+1,2,ProtoPasta,untaped pads,2750,97.83,17,9.5,,16,315
+1,3,ProtoPasta,untaped pads,2750,97.55,19,9.0,,0,322
+1,4,ProtoPasta,untaped pads,2732,97.98,15,9.5,,0,328
+1,5,ProtoPasta,untaped pads,2858,97.93,17,9.0,,0,334
+1,6,ProtoPasta,untaped pads,2743,97.85,15,9.5,,0,291
+1,7,ProtoPasta,untaped pads,2699,97.45,22,9.0,,0,293
+1,8,ProtoPasta,untaped pads,2714,97.30,24,9.0,,35,363
+1,9,ProtoPasta,untaped pads,2673,97.87,14,10.0,,0,315
+1,10,ProtoPasta,untaped pads,2466,97.93,16,8.5,,0,282
+1,11,ProtoPasta,untaped pads,2679,98.12,15,9.0,,0,285
+1,12,ProtoPasta,untaped pads,2607,97.71,15,9.0,,5,310
+1,13,ProtoPasta,untaped pads,2605,98.00,14,9.0,,2,297
+1,14,ProtoPasta,untaped pads,2673,98.05,15,9.5,,0,271
+1,15,ProtoPasta,untaped pads,2550,97.81,16,9.5,,0,285
+1,16,ProtoPasta,untaped pads,2528,97.77,16,9.0,,0,291
+1,17,ProtoPasta,untaped pads,2764,98.02,13,9.0,,0,236
+1,18,ProtoPasta,untaped pads,2652,98.18,15,9.0,,0,285
+1,19,ProtoPasta,untaped pads,2677,97.81,16,10.0,,17,288
+1,20,ProtoPasta,untaped pads,2631,97.81,16,9.0,,0,287
+2,1,ProtoPasta,pads taped,2468,98.73,9,14.0,,14,267
+2,2,ProtoPasta,pads taped,2626,99.30,8,5.5,,0,217
+2,3,ProtoPasta,pads taped,2555,99.19,12,6.5,,18,276
+2,4,ProtoPasta,pads taped,2444,99.02,7,10.0,,34,292
+2,5,ProtoPasta,pads taped,2439,99.53,8,3.5,,0,268
+2,6,ProtoPasta,pads taped,2602,99.25,12,3.0,,16,272
+2,7,ProtoPasta,pads taped,2504,99.29,9,4.0,,1,261
+2,8,ProtoPasta,pads taped,2339,99.37,7,3.0,,16,314
+2,9,ProtoPasta,pads taped,2392,99.48,7,2.5,,18,269
+2,10,ProtoPasta,pads taped,2363,99.45,7,3.5,,0,286
+2,11,ProtoPasta,pads taped,2592,99.35,9,4.0,,2,216
+2,12,ProtoPasta,pads taped,2467,99.47,6,4.0,,0,231
+2,13,ProtoPasta,pads taped,2352,99.65,6,2.0,,17,267
+2,14,ProtoPasta,pads taped,2502,99.61,7,2.0,,2,283
+2,15,ProtoPasta,pads taped,2274,99.31,10,3.0,,31,251
+2,16,ProtoPasta,pads taped,2648,98.53,9,15.5,,0,263
+2,17,ProtoPasta,pads taped,2344,99.65,5,3.5,,7,259
+2,18,ProtoPasta,pads taped,2330,99.81,5,1.0,,19,258
+2,19,ProtoPasta,pads taped,2395,99.66,3,3.0,,0,240
+2,20,ProtoPasta,pads taped,2243,99.71,5,2.0,,0,266
+3,1,ProtoPasta,pads+start taped,1885,99.28,9,2.5,1738,41,296
+3,2,ProtoPasta,pads+start taped,1975,99.78,5,1.0,1837,55,340
+3,3,ProtoPasta,pads+start taped,1872,99.91,2,1.0,1736,22,306
+3,4,ProtoPasta,pads+start taped,1884,99.86,4,1.0,1748,39,298
+3,5,ProtoPasta,pads+start taped,1861,99.77,3,2.5,1729,26,295
+3,6,ProtoPasta,pads+start taped,1909,99.83,2,2.0,657,16,305
+3,7,ProtoPasta,pads+start taped,1820,99.76,5,1.0,1685,42,305
+3,8,ProtoPasta,pads+start taped,1759,99.20,8,4.5,62,28,282
+3,9,ProtoPasta,pads+start taped,1927,99.63,4,2.5,1749,38,292
+3,10,ProtoPasta,pads+start taped,1959,99.92,2,1.0,1822,16,254
+3,11,ProtoPasta,pads+start taped,1875,99.57,4,4.0,1746,32,281
+3,12,ProtoPasta,pads+start taped,1919,99.38,8,2.5,1313,47,278
+3,13,ProtoPasta,pads+start taped,1877,99.65,4,4.5,1747,32,286
+3,14,ProtoPasta,pads+start taped,1994,99.67,3,4.0,1861,29,280
+3,15,ProtoPasta,pads+start taped,1944,99.78,4,2.0,1811,17,278
+3,16,ProtoPasta,pads+start taped,1828,99.35,6,4.5,1698,48,325
+3,17,ProtoPasta,pads+start taped,2003,99.68,3,4.0,1869,20,250
+3,18,ProtoPasta,pads+start taped,1990,97.41,13,11.0,252,40,282
+3,19,ProtoPasta,pads+start taped,1977,99.73,4,1.5,1589,25,268
+3,20,ProtoPasta,pads+start taped,1848,99.59,4,3.5,617,38,249
+3,21,Amolen,stringer on rail,1838,98.70,5,10.5,1096,1216,1398
+3,22,Amolen,stringer on rail,1912,98.67,2,18.0,1164,1143,1264
+3,23,Amolen,stringer on rail,1761,99.14,3,8.5,1035,1072,1241
+3,24,Amolen,stringer on rail,1925,99.04,2,11.0,1174,1046,1213
+3,25,Amolen,stringer on rail,1904,99.15,2,8.5,1159,936,1215
+3,26,Amolen,stringer on rail,1944,99.00,3,15.5,1217,1074,1227
+3,27,Amolen,stringer on rail,1802,98.89,5,13.0,1099,1008,1155
+3,28,Amolen,stringer on rail,1899,99.29,4,7.5,1148,912,1089
+3,29,Amolen,stringer removed,1778,99.76,3,2.5,1622,879,1060
+3,30,Amolen,stringer removed,1858,99.42,4,4.0,1078,871,1037
+3,31,Amolen,stringer removed,1875,99.97,1,0.5,1794,822,1001
+3,32,Amolen,stringer removed,1793,100.00,0,0.0,0,786,957
+3,33,Amolen,stringer removed,1903,99.83,2,2.5,1067,755,951
+3,34,Amolen,stringer removed,1920,99.97,1,0.5,1345,755,959
+3,35,Amolen,stringer removed,1913,99.63,4,2.0,601,785,977
+3,36,Amolen,stringer removed,1887,100.00,0,0.0,0,752,955
+3,37,Amolen,stringer removed,1950,100.00,0,0.0,0,790,972
+3,38,Amolen,stringer removed,1857,99.80,2,3.0,103,758,975
+3,39,Amolen,stringer removed,1964,99.45,4,4.5,360,773,943
+3,40,Amolen,stringer removed,1943,99.83,3,2.0,640,770,962

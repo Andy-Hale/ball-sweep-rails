@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 670" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1080" height="670" fill="#ffffff"/>
+  <text x="40" y="30" font-size="18" font-weight="bold" fill="#222">WS2815 Position-Chase Wiring — breadboard-row edition (Guide §7.2, 2026-08-10)</text>
+
+  <!-- ===== 12V PSU ===== -->
+  <rect x="40" y="70" width="170" height="120" rx="8" fill="#eeeeee" stroke="#444" stroke-width="2"/>
+  <text x="125" y="118" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">12V POWER</text>
+  <text x="125" y="138" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">SUPPLY</text>
+  <text x="196" y="105" font-size="16" font-weight="bold" fill="#cc2222">+</text>
+  <text x="196" y="165" font-size="16" font-weight="bold" fill="#222">&#8722;</text>
+  <circle cx="215" cy="100" r="4" fill="#cc2222"/>
+  <circle cx="215" cy="160" r="4" fill="#222"/>
+
+  <!-- ===== WS2815 strip ===== -->
+  <text x="430" y="42" font-size="14" font-weight="bold" fill="#222">WS2815 STRIP (12V, individually addressable)</text>
+  <rect x="430" y="50" width="610" height="120" rx="6" fill="#f7f2df" stroke="#444" stroke-width="2"/>
+  <line x1="405" y1="70"  x2="430" y2="70"  stroke="#444" stroke-width="2"/>
+  <line x1="405" y1="100" x2="430" y2="100" stroke="#444" stroke-width="2"/>
+  <line x1="405" y1="130" x2="430" y2="130" stroke="#444" stroke-width="2"/>
+  <line x1="405" y1="155" x2="430" y2="155" stroke="#444" stroke-width="2"/>
+  <circle cx="405" cy="70"  r="4" fill="#cc2222"/>
+  <circle cx="405" cy="100" r="4" fill="#222"/>
+  <circle cx="405" cy="130" r="4" fill="#e08a00"/>
+  <circle cx="405" cy="155" r="4" fill="#222"/>
+  <text x="440" y="75"  font-size="12" font-weight="bold" fill="#cc2222">12V</text>
+  <text x="440" y="105" font-size="12" font-weight="bold" fill="#222">GND</text>
+  <text x="452" y="135" font-size="12" font-weight="bold" fill="#e08a00">DI (data in)</text>
+  <text x="452" y="160" font-size="12" font-weight="bold" fill="#222">BI (backup &#8594; GND)</text>
+  <g fill="#ffffff" stroke="#888" stroke-width="1.5">
+    <rect x="500" y="60" width="20" height="20"/><rect x="580" y="60" width="20" height="20"/>
+    <rect x="660" y="60" width="20" height="20"/><rect x="740" y="60" width="20" height="20"/>
+    <rect x="820" y="60" width="20" height="20"/><rect x="900" y="60" width="20" height="20"/>
+    <rect x="980" y="60" width="20" height="20"/>
+  </g>
+  <line x1="500" y1="148" x2="1000" y2="148" stroke="#888" stroke-width="2"/>
+  <polygon points="1000,148 988,142 988,154" fill="#888"/>
+  <text x="700" y="143" font-size="12" fill="#666" text-anchor="middle">data direction &#8594; (connect at the arrow&#8217;s tail)</text>
+
+  <!-- capacitor -->
+  <line x1="418" y1="70" x2="418" y2="80" stroke="#222" stroke-width="2"/>
+  <line x1="409" y1="80" x2="427" y2="80" stroke="#222" stroke-width="3"/>
+  <rect x="409" y="86" width="18" height="6" fill="#999"/>
+  <line x1="418" y1="92" x2="418" y2="100" stroke="#222" stroke-width="2"/>
+  <circle cx="418" cy="70" r="3" fill="#222"/>
+  <circle cx="418" cy="100" r="3" fill="#222"/>
+  <text x="396" y="86" font-size="13" font-weight="bold" fill="#222">+</text>
+  <text x="418" y="116" font-size="11" fill="#222" text-anchor="middle">1000&#181;F</text>
+
+  <!-- ===== wires (upper) ===== -->
+  <path d="M215,100 H380 V70 H401" fill="none" stroke="#cc2222" stroke-width="4"/>
+  <path d="M215,160 H410" fill="none" stroke="#222" stroke-width="4"/>
+  <path d="M410,160 V100 H401" fill="none" stroke="#222" stroke-width="4"/>
+  <path d="M405,155 L410,160" fill="none" stroke="#222" stroke-width="3"/>
+  <circle cx="410" cy="160" r="6" fill="#222"/>
+
+  <!-- callouts -->
+  <text x="150" y="220" font-size="14" font-weight="bold" fill="#222">&#9679; COMMON GROUND — mandatory</text>
+  <line x1="352" y1="214" x2="404" y2="166" stroke="#555" stroke-width="1.5"/>
+  <text x="560" y="208" font-size="13" font-weight="bold" font-style="italic" fill="#cc2222">Strip 12V NEVER touches the ESP32.</text>
+  <text x="560" y="230" font-size="12" fill="#555">Grounds always joined: PSU&#8722;, strip GND, ESP32 GND.</text>
+  <text x="560" y="252" font-size="12" fill="#555">Capacitor stripe (&#8722;) faces GND. Keep data wire &lt;30cm.</text>
+
+  <!-- legend -->
+  <rect x="40" y="240" width="320" height="88" rx="6" fill="#fafafa" stroke="#ccc" stroke-width="1.5"/>
+  <text x="52" y="260" font-size="13" font-weight="bold" fill="#222">Legend</text>
+  <line x1="52" y1="274" x2="92" y2="274" stroke="#cc2222" stroke-width="4"/>
+  <text x="100" y="278" font-size="12" fill="#222">12V power (strip only!)</text>
+  <line x1="52" y1="292" x2="92" y2="292" stroke="#222" stroke-width="4"/>
+  <text x="100" y="296" font-size="12" fill="#222">Ground (all joined)</text>
+  <line x1="52" y1="310" x2="92" y2="310" stroke="#e08a00" stroke-width="4"/>
+  <text x="100" y="314" font-size="12" fill="#222">Data, 3.3V logic</text>
+  <circle cx="228" cy="310" r="4" fill="#999"/>
+  <text x="240" y="314" font-size="12" fill="#888">existing Test B rows</text>
+
+  <!-- ===== physical view: ESP32 straddling two breadboards, USB toward you ===== -->
+  <!-- left breadboard -->
+  <rect x="150" y="352" width="55" height="256" rx="4" fill="#fdfdf6" stroke="#999" stroke-width="1.5"/>
+  <!-- right breadboard -->
+  <rect x="315" y="352" width="55" height="256" rx="4" fill="#fdfdf6" stroke="#999" stroke-width="1.5"/>
+  <!-- flash-pin no-go zones -->
+  <rect x="150" y="554" width="55" height="39" fill="#ffe3e3"/>
+  <rect x="315" y="567" width="55" height="39" fill="#ffe3e3"/>
+  <!-- row tick lines (both boards) -->
+  <g stroke="#ddd" stroke-width="1">
+    <line x1="150" y1="600" x2="205" y2="600"/><line x1="150" y1="586.7" x2="205" y2="586.7"/>
+    <line x1="150" y1="573.3" x2="205" y2="573.3"/><line x1="150" y1="560" x2="205" y2="560"/>
+    <line x1="150" y1="546.7" x2="205" y2="546.7"/><line x1="150" y1="533.3" x2="205" y2="533.3"/>
+    <line x1="150" y1="520" x2="205" y2="520"/><line x1="150" y1="506.7" x2="205" y2="506.7"/>
+    <line x1="150" y1="493.3" x2="205" y2="493.3"/><line x1="150" y1="480" x2="205" y2="480"/>
+    <line x1="150" y1="466.7" x2="205" y2="466.7"/><line x1="150" y1="453.3" x2="205" y2="453.3"/>
+    <line x1="150" y1="440" x2="205" y2="440"/><line x1="150" y1="426.7" x2="205" y2="426.7"/>
+    <line x1="150" y1="413.3" x2="205" y2="413.3"/><line x1="150" y1="400" x2="205" y2="400"/>
+    <line x1="150" y1="386.7" x2="205" y2="386.7"/><line x1="150" y1="373.3" x2="205" y2="373.3"/>
+    <line x1="150" y1="360" x2="205" y2="360"/>
+    <line x1="315" y1="600" x2="370" y2="600"/><line x1="315" y1="586.7" x2="370" y2="586.7"/>
+    <line x1="315" y1="573.3" x2="370" y2="573.3"/><line x1="315" y1="560" x2="370" y2="560"/>
+    <line x1="315" y1="546.7" x2="370" y2="546.7"/><line x1="315" y1="533.3" x2="370" y2="533.3"/>
+    <line x1="315" y1="520" x2="370" y2="520"/><line x1="315" y1="506.7" x2="370" y2="506.7"/>
+    <line x1="315" y1="493.3" x2="370" y2="493.3"/><line x1="315" y1="480" x2="370" y2="480"/>
+    <line x1="315" y1="466.7" x2="370" y2="466.7"/><line x1="315" y1="453.3" x2="370" y2="453.3"/>
+    <line x1="315" y1="440" x2="370" y2="440"/><line x1="315" y1="426.7" x2="370" y2="426.7"/>
+    <line x1="315" y1="413.3" x2="370" y2="413.3"/><line x1="315" y1="400" x2="370" y2="400"/>
+    <line x1="315" y1="386.7" x2="370" y2="386.7"/><line x1="315" y1="373.3" x2="370" y2="373.3"/>
+    <line x1="315" y1="360" x2="370" y2="360"/>
+  </g>
+  <!-- row numbers (every few rows) -->
+  <g font-size="9" fill="#999">
+    <text x="157" y="603">1</text><text x="157" y="550">5</text><text x="157" y="483">10</text>
+    <text x="157" y="416">15</text><text x="157" y="363">19</text>
+    <text x="358" y="603" text-anchor="end">1</text><text x="358" y="550" text-anchor="end">5</text>
+    <text x="358" y="483" text-anchor="end">10</text><text x="358" y="416" text-anchor="end">15</text>
+    <text x="358" y="363" text-anchor="end">19</text>
+  </g>
+  <!-- ESP32 body -->
+  <rect x="205" y="350" width="110" height="260" rx="6" fill="#e8eef5" stroke="#444" stroke-width="2"/>
+  <text x="260" y="376" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">ESP32</text>
+  <text x="260" y="392" font-size="9" text-anchor="middle" fill="#555">(top view, USB at bottom)</text>
+  <rect x="248" y="608" width="24" height="18" fill="#ccc" stroke="#888" stroke-width="1.5"/>
+  <text x="280" y="622" font-size="12" fill="#222">USB end = row 1 (rows count from here)</text>
+  <text x="40" y="648" font-size="11" fill="#c33">Shaded = internal flash pins — NEVER connect anything there (LEFT rows 2&#8211;4, RIGHT rows 1&#8211;3).</text>
+  <text x="40" y="664" font-size="11" fill="#555">Validity check before wiring: LEFT row 19 silk reads &#8220;3V3&#8221; and RIGHT row 19 reads &#8220;GND&#8221;.</text>
+
+  <!-- highlighted rows: dots + labels -->
+  <!-- LEFT row 19 = 3V3 -->
+  <circle cx="150" cy="360" r="4.5" fill="#999"/>
+  <text x="142" y="364" font-size="11" text-anchor="end" fill="#888">19 — 3V3 &#8594; Rail A p1</text>
+  <!-- LEFT row 15 = GPIO34 -->
+  <circle cx="150" cy="413.3" r="4.5" fill="#999"/>
+  <text x="142" y="417" font-size="11" text-anchor="end" fill="#888">15 — pickup (GPIO34)</text>
+  <!-- LEFT row 11 = GPIO25 -->
+  <circle cx="150" cy="466.7" r="4.5" fill="#999"/>
+  <text x="142" y="470" font-size="11" text-anchor="end" fill="#888">11 — buzzer+ (25)</text>
+  <!-- LEFT row 6 = GND spare -->
+  <circle cx="150" cy="533.3" r="4.5" fill="#444"/>
+  <text x="142" y="537" font-size="11" text-anchor="end" fill="#444">6 — GND &#8594; Rail A p2</text>
+  <!-- LEFT row 1 = 5V ref -->
+  <circle cx="150" cy="600" r="4.5" fill="#c88"/>
+  <text x="142" y="604" font-size="11" text-anchor="end" fill="#996">1 — 5V (ref. only)</text>
+  <!-- RIGHT row 19 = GND -->
+  <circle cx="370" cy="360" r="4.5" fill="#666"/>
+  <text x="378" y="364" font-size="11" fill="#666">row 19 — GND (spare)</text>
+  <!-- RIGHT row 13 = GND common -->
+  <circle cx="370" cy="440" r="5" fill="#222"/>
+  <text x="392" y="456" font-size="12" font-weight="bold" fill="#222">row 13 — COMMON GROUND</text>
+  <!-- RIGHT row 8 = GPIO16 data -->
+  <circle cx="370" cy="506.7" r="5" fill="#e08a00"/>
+  <text x="392" y="524" font-size="12" font-weight="bold" fill="#e08a00">row 8 — LED data &#8594; 330&#937; &#8594; DI</text>
+
+  <!-- wires from breadboard rows -->
+  <path d="M370,440 H410 V166" fill="none" stroke="#222" stroke-width="4"/>
+  <path d="M370,506.7 H445 V330" fill="none" stroke="#e08a00" stroke-width="4"/>
+  <rect x="432" y="270" width="26" height="60" fill="#fff" stroke="#e08a00" stroke-width="3"/>
+  <text x="470" y="296" font-size="13" font-weight="bold" fill="#e08a00">330&#937;</text>
+  <text x="470" y="313" font-size="11" fill="#996a00">near the strip end</text>
+  <path d="M445,270 V130 H409" fill="none" stroke="#e08a00" stroke-width="4"/>
+
+  <!-- ===== ghost: existing Test B rig, row-addressed ===== -->
+  <rect x="560" y="280" width="480" height="150" rx="8" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="575" y="305" font-size="13" font-weight="bold" fill="#888">Rail rig + buzzer — existing Test B wiring, by row:</text>
+  <text x="575" y="330" font-size="12" fill="#888">LEFT row 19 &#8594; Rail A pad 1 (3.3V drive)</text>
+  <text x="575" y="350" font-size="12" fill="#888">LEFT row 6 &#8594; Rail A pad 2 (divider ground)</text>
+  <text x="575" y="370" font-size="12" fill="#888">LEFT row 15 &#8594; Rail B, either pad (pickup)</text>
+  <text x="575" y="390" font-size="12" fill="#888">LEFT row 11 &#8594; buzzer +&#160;&#160;&#183;&#160;&#160;buzzer &#8722; &#8594; any GND row</text>
+  <text x="575" y="412" font-size="11" fill="#aaa">All GND rows are the same net: LEFT 6, RIGHT 13, RIGHT 19.</text>
+  <!-- little rail sketch -->
+  <line x1="620" y1="470" x2="1010" y2="470" stroke="#bbb" stroke-width="4"/>
+  <line x1="620" y1="496" x2="1010" y2="496" stroke="#bbb" stroke-width="4"/>
+  <circle cx="815" cy="482" r="24" fill="#d5d5d5" stroke="#999" stroke-width="1.5"/>
+  <text x="815" y="530" font-size="11" text-anchor="middle" fill="#aaa">rail rig (unchanged)</text>
+</svg>
