@@ -67,6 +67,6 @@ This project is fully open source — software *and* hardware:
 
 The CERN-OHL-P explicitly grants the rights that matter for physical things: **make, use, modify, sell, and distribute products** based on these designs, with notice preservation as the only ask — and its §6 includes a patent-peace clause (patent-litigate over these designs and your license terminates). Note that what prevents anyone from *patenting* this technology is not the license but this publication itself: everything disclosed here is prior art.
 
-If this work is useful in research, cite the Zenodo DOI: https://zenodo.org/records/22054339
+If this work is useful in research, cite the Zenodo DOI: https://doi.org/10.5281/zenodo.22054586
 
 Built by **Andrew Hale** (Past Lives makerspace member), with AI-assisted engineering.
