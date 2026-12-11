@@ -4,6 +4,8 @@
 
 A standard 1-1/16" (27mm) chrome steel pinball rolling on two co-printed conductive-PLA rails becomes, simultaneously: a switch (2-wire detection), a potentiometer wiper (3-wire absolute position, ±1mm demonstrated), a speedometer and direction sensor (slope of the position signal), and a rolling test probe that localizes the track's own defects and reports its own wear. The entire sensing element is printed in one job on a dual-nozzle FDM printer — no discrete sensors, no mounting, no alignment. Add an LED strip and a buzzer and the track plays light and music; add a game loop and it's an arcade machine.
 
+**See it in a finished device:** [TiltRail](https://github.com/Andy-Hale/TiltRail) is a handheld balance game built on this sensing method, with its own control board, firmware and step-by-step assembly guide.
+
 Built at Andrew Hale's home workshop. Released under the **MIT and CERN Licenses** as an open, broad defensive publication: everything described in this repository is placed in the public domain of ideas — free for anyone to build, sell, and improve, and available to no one to patent.
 
 **First public disclosure date:** 2026-08-21
